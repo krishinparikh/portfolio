@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import { PageTitle } from "@/components/page-title";
 import { Footer } from "@/components/footer";
-import { ProjectCard } from "@/components/project-card";
+import { ProjectList } from "@/components/project-list";
 import { projects } from "@/data/projects";
-import { FadeIn } from "@/components/fade-in";
 import { AuroraBackground } from "@/components/aurora-background";
 
 export const metadata: Metadata = {
@@ -17,13 +16,17 @@ export default function Projects() {
         title="Portfolio"
         subtitle="A collection of my internship work, startup ideas, and side projects. Click inside for a detailed case study of each project, from ideation to launch."
       />
-      <div className="grid gap-4 grid-cols-2 max-w-[900px] mx-auto p-4 max-md:grid-cols-1 max-md:px-6">
-        {projects.map((project, index) => (
-          <FadeIn key={index} delay={index * 100}>
-            <ProjectCard {...project} />
-          </FadeIn>
-        ))}
-      </div>
+      {/* Leave out `content`: a component can't be sent to the client. */}
+      <ProjectList
+        projects={projects.map(({ slug, title, description, image, link, tools }) => ({
+          slug,
+          title,
+          description,
+          image,
+          link,
+          tools,
+        }))}
+      />
       <Footer />
     </AuroraBackground>
   );

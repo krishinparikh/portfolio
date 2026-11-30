@@ -48,9 +48,6 @@ export function Bio() {
         </li>
       </ul>
       <p>
-        🎥 Building <Link href="/projects/lineage">Lineage</Link>, a platform that helps older adults create a movie of their life story — inspired by my own desire to connect with my family history. Since starting in January 2026, my co-founder and I have raised $6,450 and are actively beta testing.
-      </p>
-      <p>
         💵 Former President of Case Western&apos;s{" "}
         <a
           href="https://case.edu/entrepreneurship/funding/cwru-alumni-venture-fund"
@@ -60,7 +57,7 @@ export function Bio() {
           Alumni Venture Fund
         </a>{" "}
         &mdash; a ~$1m venture fund investing in Case alumni/faculty (~$500k invested across 17
-        companies) &mdash; where I got a bird's-eye view on many industries and the opportunity to meet incredible founders.
+        companies) &mdash; where I got a bird&apos;s-eye view on many industries and the opportunity to meet incredible founders.
       </p>
       <p>
         💻 I like <Link href="/projects">building stuff</Link>,{" "}

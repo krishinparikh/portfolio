@@ -1,12 +1,6 @@
 import Image from "next/image";
 import { PhraseCarousel } from "@/components/phrase-carousel";
-import { SOCIAL_LINKS } from "@/data/constants";
-
-const socialIcons = [
-  { href: SOCIAL_LINKS.linkedin, icon: "/images/icons/linkedin.png", alt: "LinkedIn" },
-  { href: SOCIAL_LINKS.github, icon: "/images/icons/github.png", alt: "GitHub" },
-  { href: SOCIAL_LINKS.youtube, icon: "/images/icons/youtube.png", alt: "YouTube" },
-];
+import { SocialLinks } from "@/components/social-links";
 
 export function Hero() {
   return (
@@ -15,17 +9,7 @@ export function Hero() {
         <h1 className="!text-right max-md:!text-center max-md:!text-[3rem]">Krishin Parikh</h1>
         <PhraseCarousel />
         <div className="flex gap-4 justify-end">
-          {socialIcons.map(({ href, icon, alt }) => (
-            <a key={alt} href={href} target="_blank" rel="noopener noreferrer">
-              <Image
-                src={icon}
-                alt={`${alt} Icon`}
-                width={30}
-                height={30}
-                className="opacity-20 hover:opacity-50 hover:scale-110 transition-all duration-200"
-              />
-            </a>
-          ))}
+          <SocialLinks />
         </div>
       </div>
       <Image

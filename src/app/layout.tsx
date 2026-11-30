@@ -42,7 +42,9 @@ export default function RootLayout({
       >
         <Navbar />
         <ScrollToTop />
-        {children}
+        {/* Clears the fixed navbar. Kept off <body> because Radix's scroll lock
+            (used by Select and other popups) resets body padding while open. */}
+        <div className="pt-20">{children}</div>
       </body>
     </html>
   );

@@ -98,7 +98,6 @@
   body {
     @apply text-foreground;
     font-family: var(--font-geist-sans), var(--font-funnel-sans), sans-serif;
-    padding-top: 5rem;
     background: #fff;
   }
   h1 {

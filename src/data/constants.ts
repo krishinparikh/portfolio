@@ -6,6 +6,12 @@ export const SOCIAL_LINKS = {
   youtube: "https://www.youtube.com/@k2bfree",
 } as const;
 
+export const SOCIALS = [
+  { href: SOCIAL_LINKS.linkedin, icon: "/images/icons/linkedin.png", name: "LinkedIn", handle: "in/krishin-parikh" },
+  { href: SOCIAL_LINKS.github, icon: "/images/icons/github.png", name: "GitHub", handle: "@krishinparikh" },
+  { href: SOCIAL_LINKS.youtube, icon: "/images/icons/youtube.png", name: "YouTube", handle: "@k2bfree" },
+] as const;
+
 export const CONTACT = {
   email: "krishinparikh@gmail.com",
 } as const;
