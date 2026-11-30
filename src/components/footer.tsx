@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
-import { SOCIAL_LINKS, CONTACT } from "@/data/constants";
+import { CONTACT } from "@/data/constants";
+import { SocialLinks } from "@/components/social-links";
 
 export function Footer() {
   return (
@@ -18,27 +18,7 @@ export function Footer() {
           >
             {CONTACT.email}
           </a>
-          {[
-            { href: SOCIAL_LINKS.linkedin, icon: "/images/icons/linkedin.png", alt: "LinkedIn" },
-            { href: SOCIAL_LINKS.github, icon: "/images/icons/github.png", alt: "GitHub" },
-            { href: SOCIAL_LINKS.youtube, icon: "/images/icons/youtube.png", alt: "YouTube" },
-          ].map(({ href, icon, alt }) => (
-            <a
-              key={alt}
-              href={href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="opacity-20 hover:opacity-50 transition-all duration-200"
-            >
-              <Image
-                src={icon}
-                alt={`${alt} Icon`}
-                width={30}
-                height={30}
-                className="hover:scale-110 transition-transform duration-200"
-              />
-            </a>
-          ))}
+          <SocialLinks />
         </div>
       </div>
     </footer>
